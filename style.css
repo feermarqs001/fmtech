@@ -1,0 +1,110 @@
+:root {
+    --bg-color: #050505;
+    --primary: #00f2ff; /* Azul Ciano Neon */
+    --secondary: #bd00ff; /* Roxo Neon */
+    --glass: rgba(255, 255, 255, 0.03);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+
+body {
+    background-color: var(--bg-color);
+    color: #e0e0e0;
+    font-family: 'Roboto', sans-serif;
+    overflow-x: hidden;
+}
+
+/* Canvas fica fixo no fundo */
+#tech-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* Joga pra trás de tudo */
+    background: radial-gradient(circle at center, #1a0b2e 0%, #000000 100%);
+}
+
+/* Navegação */
+nav {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 5%; width: 100%; position: fixed; z-index: 100;
+    background: rgba(5, 5, 5, 0.8);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 242, 255, 0.1);
+}
+.logo { font-family: 'Orbitron', sans-serif; font-weight: 900; font-size: 1.5rem; letter-spacing: 2px; }
+.highlight { color: var(--primary); }
+.menu a { color: #fff; text-decoration: none; margin-left: 20px; font-size: 0.9rem; transition: 0.3s; }
+.btn-nav { border: 1px solid var(--primary); padding: 8px 20px; border-radius: 4px; }
+.btn-nav:hover { background: var(--primary); color: #000; box-shadow: 0 0 15px var(--primary); }
+
+/* Hero Section Centralizada */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center; /* Centraliza Horizontal */
+    align-items: center;     /* Centraliza Vertical */
+    text-align: center;
+    padding: 0 20px;
+    position: relative;
+}
+
+.tagline { color: var(--primary); font-family: 'Courier New', monospace; letter-spacing: 3px; margin-bottom: 10px; }
+
+/* Título GIGANTE */
+.main-title h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 5rem; /* Bem grande */
+    font-weight: 900;
+    line-height: 1;
+    margin-bottom: 10px;
+    letter-spacing: -2px;
+}
+
+/* Efeito Neon no Texto */
+.neon-text {
+    color: var(--secondary);
+    text-shadow: 0 0 20px var(--secondary), 0 0 40px var(--secondary);
+}
+
+.typing-effect {
+    font-size: 1.5rem; color: #aaa; margin-bottom: 40px; min-height: 30px;
+    font-weight: 300;
+}
+
+/* Botões */
+.buttons { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+.btn-primary {
+    background: linear-gradient(90deg, var(--secondary), var(--primary));
+    color: white; padding: 15px 40px; text-decoration: none; border-radius: 50px;
+    font-weight: bold; text-transform: uppercase; font-family: 'Orbitron', sans-serif;
+    box-shadow: 0 0 20px rgba(189, 0, 255, 0.3); transition: 0.3s; border: none;
+}
+.btn-primary:hover { transform: scale(1.05); box-shadow: 0 0 40px rgba(189, 0, 255, 0.6); }
+.btn-secondary {
+    border: 1px solid rgba(255,255,255,0.3); color: white; padding: 15px 40px;
+    text-decoration: none; border-radius: 50px; text-transform: uppercase; transition: 0.3s;
+}
+.btn-secondary:hover { border-color: var(--primary); color: var(--primary); }
+
+/* Serviços */
+.services { padding: 100px 5%; text-align: center; background: rgba(0,0,0,0.8); }
+.services h2 { font-family: 'Orbitron'; margin-bottom: 50px; color: var(--text-color); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+.card {
+    background: var(--glass); padding: 40px; border-radius: 15px;
+    border: 1px solid rgba(255,255,255,0.05); transition: 0.4s;
+}
+.card:hover { transform: translateY(-10px); border-color: var(--primary); box-shadow: 0 0 30px rgba(0, 242, 255, 0.1); }
+.icon { font-size: 3rem; color: var(--secondary); margin-bottom: 20px; }
+.card h3 { margin-bottom: 15px; font-size: 1.5rem; font-family: 'Orbitron'; }
+.card p { color: #888; line-height: 1.6; }
+
+footer { padding: 40px; text-align: center; border-top: 1px solid #222; background: #000; font-size: 0.9rem; color: #666; }
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .main-title h1 { font-size: 3.5rem; }
+    .nav .menu { display: none; } /* Simplificado */
+}
