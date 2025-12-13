@@ -103,8 +103,58 @@ nav {
 
 footer { padding: 40px; text-align: center; border-top: 1px solid #222; background: #000; font-size: 0.9rem; color: #666; }
 
-/* Responsivo */
+    /* ========================================= */
+/* OTIMIZAÇÃO MOBILE (ABAIXO DE 768PX) */
+/* ========================================= */
 @media (max-width: 768px) {
-    .main-title h1 { font-size: 3.5rem; }
-    .nav .menu { display: none; } /* Simplificado */
+    /* 1. Ajustes de Conteúdo Central */
+    .hero {
+        padding-top: 80px; /* Evita que o conteúdo fique debaixo da nav */
+    }
+    
+    /* Título FM TECH */
+    .main-title h1 {
+        font-size: 3rem; /* Tamanho bom para celular */
+        letter-spacing: 0;
+    }
+    
+    /* Slogan Principal */
+    .typing-effect {
+        font-size: 1.1rem;
+        min-height: 25px;
+    }
+    
+    /* 2. Botões */
+    .buttons {
+        flex-direction: column; /* Coloca os botões na vertical */
+        gap: 10px;
+    }
+    .btn-primary, .btn-secondary {
+        width: 100%; /* Ocupa a largura total */
+        text-align: center;
+        padding: 12px 20px;
+        font-size: 0.9rem;
+    }
+    
+    /* 3. Seções */
+    .services {
+        padding: 60px 5%;
+    }
+    .grid {
+        gap: 20px;
+    }
+    .card {
+        padding: 30px;
+    }
+    
+    /* 4. Navegação e Footer */
+    .menu {
+        display: none; /* Esconde o menu de links para não quebrar o layout */
+    } 
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}
 }
